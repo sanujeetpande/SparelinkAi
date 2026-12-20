@@ -1,9 +1,9 @@
-# SparelinkAi
 # SpareLink AI – Industrial Parts Network
 
 **An AI-powered industrial spare parts discovery and supplier networking platform.**
 
 [Live Demo](https://sparelinkai.netlify.app)
+
 [Demo Video](https://drive.google.com/file/d/1QiLjFl43bCWU4c4JXWPLmZtfvz-DafxH/view?usp=drivesdk)
 
 ## 🚀 Overview
