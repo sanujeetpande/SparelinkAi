@@ -2,7 +2,7 @@
 
 **An AI-powered industrial spare parts discovery and supplier networking platform.**
 
-[Live Demo](https://sparelinkai.netlify.app)
+**[ Live Demo - SpareLink AI](https://sparelinkai.netlify.app/)**
 
 [Demo Video](https://drive.google.com/file/d/1QiLjFl43bCWU4c4JXWPLmZtfvz-DafxH/view?usp=drivesdk)
 
@@ -98,7 +98,7 @@ The technologies used in this prototype can be documented here:
 
 Explore the deployed prototype:
 
-**[SpareLink AI – Live Website](https://sparelinkai.netlify.app/)**
+**[SpareLink AI](https://sparelinkai.netlify.app/)**
 
 ## 📸 Screenshots
 
@@ -122,11 +122,7 @@ The objective of SpareLink AI is to explore how artificial intelligence and digi
 
 ## 👨‍💻 Developer
 
-**Sanujeet Dilip Pande**
-
-B.Tech – Information Technology
-
-G. H. Raisoni College of Engineering, Nagpur
+**Sanujeet Pande**
 
 - GitHub: [sanujeetpande](https://github.com/sanujeetpande)
 - LinkedIn: [Sanujeet Pande](https://www.linkedin.com/in/sanujeetpande/)
